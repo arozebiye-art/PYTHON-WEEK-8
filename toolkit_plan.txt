@@ -1,0 +1,25 @@
+
+MY PYTHON TOOLKIT PLAN
+
+1. Simple Calculator
+This tool performs addition, subtraction, multiplication and division.
+Concepts: Conditionals, user input, variables and f-strings.
+
+2. To-Do List
+This tool allows users to add, view and remove tasks.
+Concepts: Lists, loops, conditionals and f-strings.
+
+3. Even or Odd Checker
+This tool checks whether a number is even or odd.
+Concepts: Conditionals, the modulo operator and f-strings.
+
+MENU TEXT
+
+Welcome to My Python Toolkit!
+
+1. Simple Calculator
+2. To-Do List
+3. Even or Odd Checker
+4. Quit
+
+Enter your choice (1-4):
